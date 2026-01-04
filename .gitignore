@@ -1,0 +1,22 @@
+# .NET
+bin/
+obj/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# EF / tooling
+*.db
+*.db-shm
+*.db-wal
+
+# OS / editor
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Secrets
+appsettings.*.json
+!appsettings.Development.json
